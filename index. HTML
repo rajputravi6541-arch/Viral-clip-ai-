@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ViralClip AI</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #10111f;
+  color: white;
+  text-align: center;
+}
+
+header {
+  padding: 22px;
+  font-size: 25px;
+  font-weight: bold;
+  color: #a78bfa;
+}
+
+.container {
+  max-width: 550px;
+  margin: 55px auto;
+  padding: 25px;
+}
+
+h1 {
+  font-size: 36px;
+}
+
+p {
+  color: #c4c4d4;
+}
+
+.box {
+  background: #202136;
+  padding: 25px;
+  border-radius: 15px;
+  margin-top: 25px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  background: #8054ed;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #693bd6;
+}
+
+#result {
+  margin-top: 20px;
+  color: #a78bfa;
+}
+</style>
+</head>
+
+<body>
+
+<header>🚀 ViralClip AI</header>
+
+<div class="container">
+
+<h1>Find Your Viral Moments</h1>
+
+<p>Discover interesting moments in your videos.</p>
+
+<div class="box">
+
+<h3>Paste Video Link</h3>
+
+<input
+type="url"
+id="videoLink"
+placeholder="Enter YouTube video link">
+
+<h3>Or Upload Video</h3>
+
+<input
+type="file"
+id="videoFile"
+accept="video/*">
+
+<button onclick="analyzeVideo()">
+✨ Find Viral Clips
+</button>
+
+<div id="result"></div>
+
+</div>
+</div>
+
+<script>
+function analyzeVideo() {
+  const link = document.getElementById("videoLink").value;
+  const file = document.getElementById("videoFile").files[0];
+  const result = document.getElementById("result");
+
+  if (!link && !file) {
+    result.innerText = "Please enter a video link or upload a video.";
+    return;
+  }
+
+  result.innerText =
+    "Your video has been selected. AI analysis will be added in the next step.";
+}
+</script>
+
+</body>
+</html>
